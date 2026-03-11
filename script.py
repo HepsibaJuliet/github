@@ -1,1 +1,1 @@
-echo "print('hepsi')"
+echo "print('julie')"
