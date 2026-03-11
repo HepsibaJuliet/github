@@ -1,1 +1,1 @@
-echo "console.log('hepsi')"
+echo "console.log('julie')"
